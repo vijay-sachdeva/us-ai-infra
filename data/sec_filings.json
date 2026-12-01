@@ -3,8 +3,8 @@
   "tier": "primary",
   "source": "SEC EDGAR submissions API (data.sec.gov)",
   "note": "Latest disclosure-relevant filings (10-K/10-Q/8-K; 20-F/6-K for foreign filers) per tracked public player. Pure primary metadata with direct EDGAR links; a company under `failures` keeps its last good data.",
-  "lastUpdated": "2026-11-30T03:07:34+00:00",
-  "fetched_at": "2026-11-30T03:07:34+00:00",
+  "lastUpdated": "2026-12-01T04:27:31+00:00",
+  "fetched_at": "2026-12-01T04:27:31+00:00",
   "companies": {
     "MSFT": {
       "cik": "0000789019",
@@ -806,6 +806,14 @@
       "filings": [
         {
           "form": "8-K",
+          "filed": "2026-11-30",
+          "report_period": "2026-11-30",
+          "accession": "0001193125-26-482098",
+          "url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526482098/d136658d8k.htm",
+          "description": "8-K"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-11-16",
           "report_period": "2026-11-11",
           "accession": "0001193125-26-463865",
@@ -842,14 +850,6 @@
           "report_period": "2026-10-19",
           "accession": "0001193125-26-424707",
           "url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526424707/d187690d8k.htm",
-          "description": "8-K"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-10-13",
-          "report_period": "2026-10-12",
-          "accession": "0001193125-26-419614",
-          "url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526419614/d38382d8k.htm",
           "description": "8-K"
         }
       ]
