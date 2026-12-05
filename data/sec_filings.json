@@ -3,8 +3,8 @@
   "tier": "primary",
   "source": "SEC EDGAR submissions API (data.sec.gov)",
   "note": "Latest disclosure-relevant filings (10-K/10-Q/8-K; 20-F/6-K for foreign filers) per tracked public player. Pure primary metadata with direct EDGAR links; a company under `failures` keeps its last good data.",
-  "lastUpdated": "2026-12-04T21:48:07+00:00",
-  "fetched_at": "2026-12-04T21:48:07+00:00",
+  "lastUpdated": "2026-12-05T03:19:44+00:00",
+  "fetched_at": "2026-12-05T03:19:44+00:00",
   "companies": {
     "MSFT": {
       "cik": "0000789019",
@@ -63,6 +63,14 @@
       "cik": "0001018724",
       "filings": [
         {
+          "form": "8-K",
+          "filed": "2026-12-04",
+          "report_period": "2026-12-01",
+          "accession": "0001104659-26-134848",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+          "description": "FORM 8-K"
+        },
+        {
           "form": "10-Q",
           "filed": "2026-10-30",
           "report_period": "2026-09-30",
@@ -101,14 +109,6 @@
           "accession": "0001018724-26-000026",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
           "description": "10-Q"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-07-30",
-          "report_period": "2026-07-30",
-          "accession": "0001018724-26-000024",
-          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000024/amzn-20260730.htm",
-          "description": "8-K"
         }
       ]
     },
@@ -752,6 +752,14 @@
       "cik": "0001451809",
       "filings": [
         {
+          "form": "8-K",
+          "filed": "2026-12-04",
+          "report_period": "2026-12-04",
+          "accession": "0001193125-26-488538",
+          "url": "https://www.sec.gov/Archives/edgar/data/1451809/000119312526488538/d271157d8k.htm",
+          "description": "8-K"
+        },
+        {
           "form": "10-Q",
           "filed": "2026-11-05",
           "report_period": "2026-09-30",
@@ -789,14 +797,6 @@
           "report_period": "2026-08-05",
           "accession": "0001451809-26-000059",
           "url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000059/sitm-20260805.htm",
-          "description": "8-K"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-07-01",
-          "report_period": "2026-06-30",
-          "accession": "0001193125-26-291561",
-          "url": "https://www.sec.gov/Archives/edgar/data/1451809/000119312526291561/d71116d8k.htm",
           "description": "8-K"
         }
       ]
