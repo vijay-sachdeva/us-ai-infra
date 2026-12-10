@@ -3,12 +3,20 @@
   "tier": "primary",
   "source": "SEC EDGAR submissions API (data.sec.gov)",
   "note": "Latest disclosure-relevant filings (10-K/10-Q/8-K; 20-F/6-K for foreign filers) per tracked public player. Pure primary metadata with direct EDGAR links; a company under `failures` keeps its last good data.",
-  "lastUpdated": "2026-12-09T00:32:23+00:00",
-  "fetched_at": "2026-12-09T00:32:23+00:00",
+  "lastUpdated": "2026-12-10T04:52:42+00:00",
+  "fetched_at": "2026-12-10T04:52:42+00:00",
   "companies": {
     "MSFT": {
       "cik": "0000789019",
       "filings": [
+        {
+          "form": "8-K",
+          "filed": "2026-12-09",
+          "report_period": "2026-12-08",
+          "accession": "0001193125-26-492053",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+          "description": "8-K"
+        },
         {
           "form": "8-K",
           "filed": "2026-11-05",
@@ -47,14 +55,6 @@
           "report_period": "2026-10-28",
           "accession": "0001193125-26-436122",
           "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm",
-          "description": "8-K"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-09-02",
-          "report_period": "2026-09-02",
-          "accession": "0001193125-26-380280",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965d8k.htm",
           "description": "8-K"
         }
       ]
@@ -275,6 +275,22 @@
       "cik": "0001045810",
       "filings": [
         {
+          "form": "10-Q",
+          "filed": "2026-12-09",
+          "report_period": "2026-10-25",
+          "accession": "0001045810-26-000101",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "description": "10-Q"
+        },
+        {
+          "form": "8-K",
+          "filed": "2026-12-09",
+          "report_period": "2026-12-07",
+          "accession": "0001045810-26-000100",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+          "description": "8-K"
+        },
+        {
           "form": "8-K",
           "filed": "2026-11-23",
           "report_period": "2026-11-22",
@@ -305,28 +321,20 @@
           "accession": "0001045810-26-000078",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
           "description": "8-K"
-        },
-        {
-          "form": "10-Q",
-          "filed": "2026-08-26",
-          "report_period": "2026-07-26",
-          "accession": "0001045810-26-000075",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
-          "description": "10-Q"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-08-26",
-          "report_period": "2026-08-26",
-          "accession": "0001045810-26-000073",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm",
-          "description": "8-K"
         }
       ]
     },
     "CRWV": {
       "cik": "0001769628",
       "filings": [
+        {
+          "form": "8-K",
+          "filed": "2026-12-09",
+          "report_period": "2026-12-07",
+          "accession": "0001769628-26-000490",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+          "description": "8-K"
+        },
         {
           "form": "10-Q",
           "filed": "2026-11-12",
@@ -366,14 +374,6 @@
           "accession": "0001769628-26-000366",
           "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm",
           "description": "10-Q"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-08-11",
-          "report_period": "2026-08-11",
-          "accession": "0001769628-26-000362",
-          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000362/crwv-20260811.htm",
-          "description": "8-K"
         }
       ]
     },
@@ -594,6 +594,14 @@
       "filings": [
         {
           "form": "8-K",
+          "filed": "2026-12-09",
+          "report_period": "2026-12-09",
+          "accession": "0001730168-26-000089",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+          "description": "8-K"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-10-27",
           "report_period": "2026-10-26",
           "accession": "0001193125-26-434271",
@@ -630,14 +638,6 @@
           "report_period": "2026-06-17",
           "accession": "0001193125-26-275077",
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526275077/d149683d8k.htm",
-          "description": "8-K"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-06-11",
-          "report_period": "2026-06-11",
-          "accession": "0001193125-26-266777",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526266777/d152717d8k.htm",
           "description": "8-K"
         }
       ]
