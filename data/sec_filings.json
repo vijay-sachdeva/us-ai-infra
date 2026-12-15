@@ -3,8 +3,8 @@
   "tier": "primary",
   "source": "SEC EDGAR submissions API (data.sec.gov)",
   "note": "Latest disclosure-relevant filings (10-K/10-Q/8-K; 20-F/6-K for foreign filers) per tracked public player. Pure primary metadata with direct EDGAR links; a company under `failures` keeps its last good data.",
-  "lastUpdated": "2026-12-14T04:48:00+00:00",
-  "fetched_at": "2026-12-14T04:48:00+00:00",
+  "lastUpdated": "2026-12-15T11:10:23+00:00",
+  "fetched_at": "2026-12-15T11:10:23+00:00",
   "companies": {
     "MSFT": {
       "cik": "0000789019",
@@ -223,6 +223,14 @@
       "filings": [
         {
           "form": "8-K",
+          "filed": "2026-12-14",
+          "report_period": "2026-12-14",
+          "accession": "0001193125-26-495937",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+          "description": "8-K"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-11-20",
           "report_period": "2026-11-18",
           "accession": "0001193125-26-470351",
@@ -260,14 +268,6 @@
           "accession": "0001193125-26-389274",
           "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
           "description": "10-Q"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-09-10",
-          "report_period": "2026-09-10",
-          "accession": "0001193125-26-387905",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-20260910.htm",
-          "description": "8-K"
         }
       ]
     },
@@ -329,6 +329,14 @@
       "filings": [
         {
           "form": "8-K",
+          "filed": "2026-12-14",
+          "report_period": "2026-12-11",
+          "accession": "0001769628-26-000496",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+          "description": "8-K"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-12-09",
           "report_period": "2026-12-07",
           "accession": "0001769628-26-000490",
@@ -366,20 +374,20 @@
           "accession": "0001769628-26-000429",
           "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000429/crwv-20260917.htm",
           "description": "8-K"
-        },
-        {
-          "form": "10-Q",
-          "filed": "2026-08-12",
-          "report_period": "2026-06-30",
-          "accession": "0001769628-26-000366",
-          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm",
-          "description": "10-Q"
         }
       ]
     },
     "APLD": {
       "cik": "0001144879",
       "filings": [
+        {
+          "form": "8-K",
+          "filed": "2026-12-14",
+          "report_period": "2026-12-11",
+          "accession": "0001493152-26-056589",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
+          "description": "8-K"
+        },
         {
           "form": "8-K",
           "filed": "2026-12-08",
@@ -419,14 +427,6 @@
           "accession": "0001144879-26-000063",
           "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000063/apld-20261104.htm",
           "description": "8-K"
-        },
-        {
-          "form": "10-Q",
-          "filed": "2026-10-07",
-          "report_period": "2026-08-31",
-          "accession": "0001144879-26-000059",
-          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
-          "description": "10-Q"
         }
       ]
     },
