@@ -1,68 +1,68 @@
 {
-  "lastUpdated": "2026-12-15T11:08:23Z",
+  "lastUpdated": "2026-12-16T06:53:08Z",
   "tier": "primary",
   "source": "EIA-930 (demand) + EIA-860 (capacity)",
   "regions": {
     "PJM": {
       "peak_mw": 111437,
-      "avg_mw": 94917,
-      "latest_mw": 86706,
+      "avg_mw": 95159,
+      "latest_mw": 94256,
       "capacity_mw": 185000,
       "headroom_pct": 39.8
     },
     "MISO": {
-      "peak_mw": 90308,
-      "avg_mw": 73988,
-      "latest_mw": 78475,
+      "peak_mw": 92102,
+      "avg_mw": 74236,
+      "latest_mw": 86049,
       "capacity_mw": 145000,
-      "headroom_pct": 37.7
+      "headroom_pct": 36.5
     },
     "SWPP": {
-      "peak_mw": 38704,
-      "avg_mw": 33197,
-      "latest_mw": 35133,
+      "peak_mw": 40892,
+      "avg_mw": 33279,
+      "latest_mw": 40892,
       "capacity_mw": 95000,
-      "headroom_pct": 59.3
+      "headroom_pct": 57.0
     },
     "ERCO": {
-      "peak_mw": 60912,
-      "avg_mw": 51919,
-      "latest_mw": 55765,
+      "peak_mw": 64600,
+      "avg_mw": 52101,
+      "latest_mw": 55990,
       "capacity_mw": 110000,
-      "headroom_pct": 44.6
+      "headroom_pct": 41.3
     },
     "CISO": {
       "peak_mw": 31755,
-      "avg_mw": 25526,
-      "latest_mw": 23156,
+      "avg_mw": 25551,
+      "latest_mw": 26826,
       "capacity_mw": 80000,
       "headroom_pct": 60.3
     },
     "ISNE": {
       "peak_mw": 16238,
-      "avg_mw": 12953,
-      "latest_mw": 11147,
+      "avg_mw": 13010,
+      "latest_mw": 11390,
       "capacity_mw": 31000,
       "headroom_pct": 47.6
     },
     "NYIS": {
       "peak_mw": 19482,
-      "avg_mw": 16090,
-      "latest_mw": 13361,
+      "avg_mw": 16142,
+      "latest_mw": 15173,
       "capacity_mw": 40000,
       "headroom_pct": 51.3
     },
     "SOCO": {
-      "peak_mw": 31970,
-      "avg_mw": 25309,
-      "latest_mw": 21707,
+      "peak_mw": 33547,
+      "avg_mw": 25539,
+      "latest_mw": 28422,
       "capacity_mw": 52000,
-      "headroom_pct": 38.5
+      "headroom_pct": 35.5
     },
     "DUK": {
       "peak_mw": 16326,
-      "avg_mw": 11854,
-      "latest_mw": 9263,
+      "avg_mw": 11897,
+      "latest_mw": 12017,
       "capacity_mw": 50000,
       "headroom_pct": 67.3
     }
