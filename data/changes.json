@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-21T00:54:08Z",
+  "computed_at": "2026-12-22T03:00:53Z",
   "window_days": 7,
   "tier": "computed",
   "note": "Deltas computed from the archived daily snapshots in data/history/ — arithmetic over the cited feeds, never estimates. Grid load and retail power prices are excluded on purpose: their weekly deltas are weather/period noise, not structure.",
@@ -36,29 +36,17 @@
     {
       "key": "gpu_prices",
       "label": "GPU rental list prices",
-      "latest": "2026-12-21",
-      "baseline": "2026-12-14",
+      "latest": "2026-12-22",
+      "baseline": "2026-12-15",
       "src": "provider pricing pages (primary; see Tokens)",
-      "items": [
-        {
-          "kind": "price",
-          "text": "RunPod B200: $5.98 → $8.99/GPU-hr (+50.3%)"
-        },
-        {
-          "kind": "price",
-          "text": "RunPod H100 SXM: $2.69 → $4.39/GPU-hr (+63.2%)"
-        },
-        {
-          "kind": "price",
-          "text": "RunPod H200: $3.59 → $5.29/GPU-hr (+47.4%)"
-        }
-      ]
+      "items": [],
+      "note": "list prices held flat in this window"
     },
     {
       "key": "queues",
       "label": "Interconnection queues (LBNL)",
-      "latest": "2026-12-21",
-      "baseline": "2026-12-14",
+      "latest": "2026-12-22",
+      "baseline": "2026-12-15",
       "src": "LBNL Queued Up (annual; see Buildout)",
       "items": [],
       "note": "no new LBNL snapshot in this window — the queue series updates annually"
