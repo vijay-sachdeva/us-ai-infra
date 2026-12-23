@@ -1,216 +1,216 @@
 {
-  "lastUpdated": "2026-12-22T20:11:14Z",
+  "lastUpdated": "2026-12-23T01:56:46Z",
   "tier": "primary",
   "source": "EIA retail-sales (sector IND)",
-  "period": "2026-09",
+  "period": "2026-10",
   "states": {
     "AK": {
-      "ind_cents_kwh": 19.43,
-      "ind_usd_mwh": 194.3
+      "ind_cents_kwh": 23.08,
+      "ind_usd_mwh": 230.8
     },
     "AL": {
-      "ind_cents_kwh": 8.15,
-      "ind_usd_mwh": 81.5
+      "ind_cents_kwh": 7.74,
+      "ind_usd_mwh": 77.4
     },
     "AR": {
-      "ind_cents_kwh": 7.82,
-      "ind_usd_mwh": 78.2
+      "ind_cents_kwh": 6.9,
+      "ind_usd_mwh": 69.0
     },
     "AZ": {
-      "ind_cents_kwh": 7.95,
-      "ind_usd_mwh": 79.5
+      "ind_cents_kwh": 7.54,
+      "ind_usd_mwh": 75.4
     },
     "CA": {
-      "ind_cents_kwh": 24.17,
-      "ind_usd_mwh": 241.7
+      "ind_cents_kwh": 22.65,
+      "ind_usd_mwh": 226.5
     },
     "CO": {
-      "ind_cents_kwh": 10.04,
-      "ind_usd_mwh": 100.4
-    },
-    "CT": {
-      "ind_cents_kwh": 15.72,
-      "ind_usd_mwh": 157.2
-    },
-    "DC": {
-      "ind_cents_kwh": 10.01,
-      "ind_usd_mwh": 100.1
-    },
-    "DE": {
-      "ind_cents_kwh": 10.43,
-      "ind_usd_mwh": 104.3
-    },
-    "FL": {
       "ind_cents_kwh": 9.18,
       "ind_usd_mwh": 91.8
     },
+    "CT": {
+      "ind_cents_kwh": 16.06,
+      "ind_usd_mwh": 160.6
+    },
+    "DC": {
+      "ind_cents_kwh": 15.31,
+      "ind_usd_mwh": 153.1
+    },
+    "DE": {
+      "ind_cents_kwh": 9.72,
+      "ind_usd_mwh": 97.2
+    },
+    "FL": {
+      "ind_cents_kwh": 9.44,
+      "ind_usd_mwh": 94.4
+    },
     "GA": {
-      "ind_cents_kwh": 8.81,
-      "ind_usd_mwh": 88.1
+      "ind_cents_kwh": 7.16,
+      "ind_usd_mwh": 71.6
     },
     "HI": {
-      "ind_cents_kwh": 40.89,
-      "ind_usd_mwh": 408.9
+      "ind_cents_kwh": 42.04,
+      "ind_usd_mwh": 420.4
     },
     "IA": {
-      "ind_cents_kwh": 8.8,
-      "ind_usd_mwh": 88.0
+      "ind_cents_kwh": 6.7,
+      "ind_usd_mwh": 67.0
     },
     "ID": {
-      "ind_cents_kwh": 8.69,
-      "ind_usd_mwh": 86.9
+      "ind_cents_kwh": 8.22,
+      "ind_usd_mwh": 82.2
     },
     "IL": {
-      "ind_cents_kwh": 12.01,
-      "ind_usd_mwh": 120.1
+      "ind_cents_kwh": 11.68,
+      "ind_usd_mwh": 116.8
     },
     "IN": {
-      "ind_cents_kwh": 9.41,
-      "ind_usd_mwh": 94.1
-    },
-    "KS": {
-      "ind_cents_kwh": 8.46,
-      "ind_usd_mwh": 84.6
-    },
-    "KY": {
-      "ind_cents_kwh": 7.21,
-      "ind_usd_mwh": 72.1
-    },
-    "LA": {
-      "ind_cents_kwh": 6.55,
-      "ind_usd_mwh": 65.5
-    },
-    "MA": {
-      "ind_cents_kwh": 19.05,
-      "ind_usd_mwh": 190.5
-    },
-    "MD": {
-      "ind_cents_kwh": 14.21,
-      "ind_usd_mwh": 142.1
-    },
-    "ME": {
-      "ind_cents_kwh": 13.51,
-      "ind_usd_mwh": 135.1
-    },
-    "MI": {
       "ind_cents_kwh": 9.43,
       "ind_usd_mwh": 94.3
     },
+    "KS": {
+      "ind_cents_kwh": 8.48,
+      "ind_usd_mwh": 84.8
+    },
+    "KY": {
+      "ind_cents_kwh": 6.97,
+      "ind_usd_mwh": 69.7
+    },
+    "LA": {
+      "ind_cents_kwh": 6.3,
+      "ind_usd_mwh": 63.0
+    },
+    "MA": {
+      "ind_cents_kwh": 19.18,
+      "ind_usd_mwh": 191.8
+    },
+    "MD": {
+      "ind_cents_kwh": 14.78,
+      "ind_usd_mwh": 147.8
+    },
+    "ME": {
+      "ind_cents_kwh": 13.52,
+      "ind_usd_mwh": 135.2
+    },
+    "MI": {
+      "ind_cents_kwh": 9.26,
+      "ind_usd_mwh": 92.6
+    },
     "MN": {
-      "ind_cents_kwh": 9.89,
-      "ind_usd_mwh": 98.9
+      "ind_cents_kwh": 8.8,
+      "ind_usd_mwh": 88.0
     },
     "MO": {
-      "ind_cents_kwh": 10.21,
-      "ind_usd_mwh": 102.1
+      "ind_cents_kwh": 8.1,
+      "ind_usd_mwh": 81.0
     },
     "MS": {
-      "ind_cents_kwh": 7.22,
-      "ind_usd_mwh": 72.2
+      "ind_cents_kwh": 7.32,
+      "ind_usd_mwh": 73.2
     },
     "MT": {
-      "ind_cents_kwh": 7.3,
-      "ind_usd_mwh": 73.0
+      "ind_cents_kwh": 7.65,
+      "ind_usd_mwh": 76.5
     },
     "NC": {
-      "ind_cents_kwh": 8.45,
-      "ind_usd_mwh": 84.5
+      "ind_cents_kwh": 8.38,
+      "ind_usd_mwh": 83.8
     },
     "ND": {
-      "ind_cents_kwh": 8.35,
-      "ind_usd_mwh": 83.5
+      "ind_cents_kwh": 8.15,
+      "ind_usd_mwh": 81.5
     },
     "NE": {
-      "ind_cents_kwh": 8.72,
-      "ind_usd_mwh": 87.2
+      "ind_cents_kwh": 7.62,
+      "ind_usd_mwh": 76.2
     },
     "NH": {
-      "ind_cents_kwh": 16.59,
-      "ind_usd_mwh": 165.9
+      "ind_cents_kwh": 16.49,
+      "ind_usd_mwh": 164.9
     },
     "NJ": {
-      "ind_cents_kwh": 14.31,
-      "ind_usd_mwh": 143.1
+      "ind_cents_kwh": 13.48,
+      "ind_usd_mwh": 134.8
     },
     "NM": {
-      "ind_cents_kwh": 6.18,
-      "ind_usd_mwh": 61.8
+      "ind_cents_kwh": 5.88,
+      "ind_usd_mwh": 58.8
     },
     "NV": {
-      "ind_cents_kwh": 10.07,
-      "ind_usd_mwh": 100.7
+      "ind_cents_kwh": 7.26,
+      "ind_usd_mwh": 72.6
     },
     "NY": {
-      "ind_cents_kwh": 10.2,
-      "ind_usd_mwh": 102.0
+      "ind_cents_kwh": 10.29,
+      "ind_usd_mwh": 102.9
     },
     "OH": {
-      "ind_cents_kwh": 10.19,
-      "ind_usd_mwh": 101.9
+      "ind_cents_kwh": 10.41,
+      "ind_usd_mwh": 104.1
     },
     "OK": {
-      "ind_cents_kwh": 8.39,
-      "ind_usd_mwh": 83.9
+      "ind_cents_kwh": 7.23,
+      "ind_usd_mwh": 72.3
     },
     "OR": {
-      "ind_cents_kwh": 8.51,
-      "ind_usd_mwh": 85.1
-    },
-    "PA": {
-      "ind_cents_kwh": 10.31,
-      "ind_usd_mwh": 103.1
-    },
-    "RI": {
-      "ind_cents_kwh": 20.55,
-      "ind_usd_mwh": 205.5
-    },
-    "SC": {
-      "ind_cents_kwh": 8.09,
-      "ind_usd_mwh": 80.9
-    },
-    "SD": {
-      "ind_cents_kwh": 9.86,
-      "ind_usd_mwh": 98.6
-    },
-    "TN": {
-      "ind_cents_kwh": 6.81,
-      "ind_usd_mwh": 68.1
-    },
-    "TX": {
-      "ind_cents_kwh": 6.99,
-      "ind_usd_mwh": 69.9
-    },
-    "US": {
-      "ind_cents_kwh": 9.52,
-      "ind_usd_mwh": 95.2
-    },
-    "UT": {
       "ind_cents_kwh": 8.55,
       "ind_usd_mwh": 85.5
     },
+    "PA": {
+      "ind_cents_kwh": 10.68,
+      "ind_usd_mwh": 106.8
+    },
+    "RI": {
+      "ind_cents_kwh": 22.39,
+      "ind_usd_mwh": 223.9
+    },
+    "SC": {
+      "ind_cents_kwh": 8.12,
+      "ind_usd_mwh": 81.2
+    },
+    "SD": {
+      "ind_cents_kwh": 9.26,
+      "ind_usd_mwh": 92.6
+    },
+    "TN": {
+      "ind_cents_kwh": 6.41,
+      "ind_usd_mwh": 64.1
+    },
+    "TX": {
+      "ind_cents_kwh": 7.19,
+      "ind_usd_mwh": 71.9
+    },
+    "US": {
+      "ind_cents_kwh": 9.16,
+      "ind_usd_mwh": 91.6
+    },
+    "UT": {
+      "ind_cents_kwh": 8.35,
+      "ind_usd_mwh": 83.5
+    },
     "VA": {
-      "ind_cents_kwh": 9.86,
-      "ind_usd_mwh": 98.6
+      "ind_cents_kwh": 10.27,
+      "ind_usd_mwh": 102.7
     },
     "VT": {
-      "ind_cents_kwh": 13.01,
-      "ind_usd_mwh": 130.1
+      "ind_cents_kwh": 15.87,
+      "ind_usd_mwh": 158.7
     },
     "WA": {
-      "ind_cents_kwh": 7.59,
-      "ind_usd_mwh": 75.9
+      "ind_cents_kwh": 7.72,
+      "ind_usd_mwh": 77.2
     },
     "WI": {
-      "ind_cents_kwh": 10.35,
-      "ind_usd_mwh": 103.5
+      "ind_cents_kwh": 8.79,
+      "ind_usd_mwh": 87.9
     },
     "WV": {
-      "ind_cents_kwh": 8.18,
-      "ind_usd_mwh": 81.8
-    },
-    "WY": {
       "ind_cents_kwh": 8.22,
       "ind_usd_mwh": 82.2
+    },
+    "WY": {
+      "ind_cents_kwh": 8.58,
+      "ind_usd_mwh": 85.8
     }
   }
 }
