@@ -1351,3 +1351,11 @@ date,provider,sku,usd_per_gpu_hr,source_url,retrieved_at
 2026-12-24,runpod,B200,8.99,https://www.runpod.io/pricing,2026-12-24T19:45:59+00:00
 2026-12-24,runpod,H100 SXM,4.39,https://www.runpod.io/pricing,2026-12-24T19:45:59+00:00
 2026-12-24,runpod,H200,5.29,https://www.runpod.io/pricing,2026-12-24T19:45:59+00:00
+2026-12-25,lambda,B200,7.79,https://lambda.ai/pricing,2026-12-25T02:08:37+00:00
+2026-12-25,lambda,H100 SXM,4.69,https://lambda.ai/pricing,2026-12-25T02:08:37+00:00
+2026-12-25,nebius,B200,0.99,https://nebius.com/prices,2026-12-25T02:08:37+00:00
+2026-12-25,nebius,H100 SXM,0.79,https://nebius.com/prices,2026-12-25T02:08:37+00:00
+2026-12-25,nebius,H200,0.79,https://nebius.com/prices,2026-12-25T02:08:37+00:00
+2026-12-25,runpod,B200,8.99,https://www.runpod.io/pricing,2026-12-25T02:08:37+00:00
+2026-12-25,runpod,H100 SXM,4.39,https://www.runpod.io/pricing,2026-12-25T02:08:37+00:00
+2026-12-25,runpod,H200,5.29,https://www.runpod.io/pricing,2026-12-25T02:08:37+00:00
