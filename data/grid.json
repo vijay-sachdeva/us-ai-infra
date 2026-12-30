@@ -1,68 +1,68 @@
 {
-  "lastUpdated": "2026-12-29T21:02:42Z",
+  "lastUpdated": "2026-12-30T02:24:09Z",
   "tier": "primary",
   "source": "EIA-930 (demand) + EIA-860 (capacity)",
   "regions": {
     "PJM": {
       "peak_mw": 118402,
-      "avg_mw": 99122,
-      "latest_mw": 100828,
+      "avg_mw": 99166,
+      "latest_mw": 107167,
       "capacity_mw": 185000,
       "headroom_pct": 36.0
     },
     "MISO": {
       "peak_mw": 91638,
-      "avg_mw": 76425,
-      "latest_mw": 77404,
+      "avg_mw": 76457,
+      "latest_mw": 84100,
       "capacity_mw": 145000,
       "headroom_pct": 36.8
     },
     "SWPP": {
       "peak_mw": 40669,
-      "avg_mw": 34590,
-      "latest_mw": 34704,
+      "avg_mw": 34594,
+      "latest_mw": 36920,
       "capacity_mw": 95000,
       "headroom_pct": 57.2
     },
     "ERCO": {
       "peak_mw": 64600,
-      "avg_mw": 53130,
-      "latest_mw": 52974,
+      "avg_mw": 53135,
+      "latest_mw": 57006,
       "capacity_mw": 110000,
       "headroom_pct": 41.3
     },
     "CISO": {
       "peak_mw": 31341,
-      "avg_mw": 26017,
-      "latest_mw": 31299,
+      "avg_mw": 26012,
+      "latest_mw": 28152,
       "capacity_mw": 80000,
       "headroom_pct": 60.8
     },
     "ISNE": {
       "peak_mw": 16388,
-      "avg_mw": 13442,
-      "latest_mw": 14265,
+      "avg_mw": 13468,
+      "latest_mw": 15607,
       "capacity_mw": 31000,
       "headroom_pct": 47.1
     },
     "NYIS": {
       "peak_mw": 20662,
-      "avg_mw": 16708,
-      "latest_mw": 17839,
+      "avg_mw": 16747,
+      "latest_mw": 19312,
       "capacity_mw": 40000,
       "headroom_pct": 48.3
     },
     "SOCO": {
       "peak_mw": 38050,
-      "avg_mw": 27822,
-      "latest_mw": 28452,
+      "avg_mw": 27937,
+      "latest_mw": 31644,
       "capacity_mw": 52000,
       "headroom_pct": 26.8
     },
     "DUK": {
       "peak_mw": 18840,
-      "avg_mw": 12857,
-      "latest_mw": 13249,
+      "avg_mw": 12915,
+      "latest_mw": 14576,
       "capacity_mw": 50000,
       "headroom_pct": 62.3
     }
