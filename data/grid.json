@@ -1,70 +1,70 @@
 {
-  "lastUpdated": "2026-12-31T20:46:28Z",
+  "lastUpdated": "2027-01-01T02:24:31Z",
   "tier": "primary",
   "source": "EIA-930 (demand) + EIA-860 (capacity)",
   "regions": {
     "PJM": {
       "peak_mw": 118402,
-      "avg_mw": 99364,
-      "latest_mw": 97084,
+      "avg_mw": 99366,
+      "latest_mw": 105834,
       "capacity_mw": 185000,
       "headroom_pct": 36.0
     },
     "MISO": {
       "peak_mw": 91638,
-      "avg_mw": 76588,
-      "latest_mw": 76997,
+      "avg_mw": 76547,
+      "latest_mw": 79736,
       "capacity_mw": 145000,
       "headroom_pct": 36.8
     },
     "SWPP": {
       "peak_mw": 40669,
-      "avg_mw": 34635,
-      "latest_mw": 33465,
+      "avg_mw": 34664,
+      "latest_mw": 33517,
       "capacity_mw": 95000,
       "headroom_pct": 57.2
     },
     "ERCO": {
       "peak_mw": 64600,
-      "avg_mw": 53226,
-      "latest_mw": 50095,
+      "avg_mw": 53263,
+      "latest_mw": 53390,
       "capacity_mw": 110000,
       "headroom_pct": 41.3
     },
     "CISO": {
-      "peak_mw": 31341,
-      "avg_mw": 25983,
-      "latest_mw": 24212,
+      "peak_mw": 31299,
+      "avg_mw": 25962,
+      "latest_mw": 26525,
       "capacity_mw": 80000,
-      "headroom_pct": 60.8
+      "headroom_pct": 60.9
     },
     "ISNE": {
       "peak_mw": 16681,
-      "avg_mw": 13515,
-      "latest_mw": 13390,
+      "avg_mw": 13520,
+      "latest_mw": 15610,
       "capacity_mw": 31000,
       "headroom_pct": 46.2
     },
     "NYIS": {
       "peak_mw": 20662,
-      "avg_mw": 16757,
-      "latest_mw": 16620,
+      "avg_mw": 16772,
+      "latest_mw": 18994,
       "capacity_mw": 40000,
       "headroom_pct": 48.3
     },
     "SOCO": {
       "peak_mw": 38050,
-      "avg_mw": 28261,
-      "latest_mw": 27736,
+      "avg_mw": 28364,
+      "latest_mw": 30048,
       "capacity_mw": 52000,
       "headroom_pct": 26.8
     },
     "DUK": {
-      "peak_mw": 18840,
-      "avg_mw": 12988,
-      "latest_mw": 12195,
+      "peak_mw": 27489,
+      "avg_mw": 13055,
+      "latest_mw": 14380,
       "capacity_mw": 50000,
-      "headroom_pct": 62.3
+      "headroom_pct": 45.0
     }
   }
 }
